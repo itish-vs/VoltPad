@@ -5,6 +5,7 @@
 Native Android Bluetooth Classic HID gamepad. Designed for Android TV / Google TV games with generic controller support. No companion TV app, Wi-Fi, Internet permission, analytics, advertising, external runtime libraries or root required. Original dark mint controller layout and adaptive launcher icon.
 
 ## Build on Windows
+<img width="1285" height="582" alt="image" src="https://github.com/user-attachments/assets/eb076865-0d26-4af8-8a4d-a340f01ec1d8" />
 
 Requirements (one-time):
 
